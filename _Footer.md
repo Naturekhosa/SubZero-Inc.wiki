@@ -14,11 +14,11 @@
 ### create_listing.dart
 - This provides an interface and functionality for the user to create a listing by providing the name,category, description and also upload the picture of the item they want to swap.
 
-### userlist.dart
+### browse_listings.dart
 - This screen shows the user the items that are available to swap. The user can scroll up and down and check all the items that are available.
 
 ## We also have the main.dart under SubZero-Inc/lib/
-### This is our main function which combines all the functionalities and runs them as one.
+### This is our main function which is responsible for running our app.
 
 
 
