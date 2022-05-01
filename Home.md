@@ -31,3 +31,16 @@ The "client-server" characteristic describes the relationship of cooperating pro
 
 whether a computer is a client, a server. or both, is determined by the nature of the application that requires the service functions. For example, a single computer can run a web server and file server software at the same time to serve different data to clients making different kinds of requests. The client software can also communicate with server software within the same computer. Communication between servers such as synchronizing data is sometimes called inter-server or server to server communication.
 
+In the client-server model, the server is often designed to operate as a centralized system that serves many clients. The computing power, memory, and storage requirements of a server requirements of a server must be scaled appropriately to the expected workload. Load-balancing and failover systems are often employed to scale the server beyond a single physical machine.
+
+The following are typical features of a client/server application:
+1. A client program can request services from multiple server programs.
+2. A client program does not need to be aware of the actual subprograms that provide a service.
+3. Multiple subprograms can work together to provide the service.
+4. Multiple client programs can request services from a single program.
+5. A server program can provide multiple services.
+6. Typically, the server program runs on a machine that is remote from the machine running the client program.
+
+## Diagram of Client-Server Architecture
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/1200px-Client-server-model.svg.png)
+
