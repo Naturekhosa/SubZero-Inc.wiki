@@ -7,16 +7,16 @@
 - This activity allows a user to click an view their account details, listings, reset password or logout. It contains the Account Details Button which redirects the user to a page where they will be able to view and edit their account details, the user can also upload a profile picture. The will be "Your Listings" Button which redirects the user to a page where they will be able to view and edit the listings which they have created. There will also be a reset password button to allow the user to reset their password for security purposes. 
 
 ### details_screen.dart
-- 
+- This activity is for display the details of a listing.
 
 ### forget_password_screen.dart
--
+- This activity is for resetting the password in case a user forgets it.
 
 ### Splash_screen.dart
 - This activity displays our logo and app name to the user.
 
 ### registration_screen.dart
-- This provides an interface and functionality to allow the user sign up with various details such as their name, surname, email addres, city and surbub which they reside, etc.
+- This provides an interface and functionality to allow the user sign up with various details such as their name, surname, email address, city and suburb which they reside, etc.
 
 ### login_screen.dart
 - This provides an interface and functionality to allow the user to log into the app using a valid email and password.
@@ -41,7 +41,7 @@ The "client-server" characteristic describes the relationship of cooperating pro
 
 whether a computer is a client, a server. or both, is determined by the nature of the application that requires the service functions. For example, a single computer can run a web server and file server software at the same time to serve different data to clients making different kinds of requests. The client software can also communicate with server software within the same computer. Communication between servers such as synchronizing data is sometimes called inter-server or server to server communication.
 
-In the client-server model, the server is often designed to operate as a centralized system that serves many clients. The computing power, memory, and storage requirements of a server requirements of a server must be scaled appropriately to the expected workload. Load-balancing and failover systems are often employed to scale the server beyond a single physical machine.
+In the client-server model, the server is often designed to operate as a centralized system that serves many clients. The computing power, memory, and storage requirements of a server requirements of a server must be scaled appropriately to the expected workload. Load-balancing and fail-over systems are often employed to scale the server beyond a single physical machine.
 
 The following are typical features of a client/server application:
 1. A client program can request services from multiple server programs.
@@ -82,7 +82,7 @@ In this architecture, client and server machines are connected directly incorpor
 
 
 ### 3-Tier Architecture.
-* In this 3-tier architecture, middleware is needed because if client machine sends the request to server machine then firstly this request is recieved by middle layer, and finally this request is obtained to server. So, firstly response of server is received by middle layer the it is obtained to client machine. All data logic and business logic are stored on the middleware. Due to use of middleware, to improve its flexibility and deliver excellent performance.
+* In this 3-tier architecture, middle-ware is needed because if client machine sends the request to server machine then firstly this request is received by middle layer, and finally this request is obtained to server. So, firstly response of server is received by middle layer the it is obtained to client machine. All data logic and business logic are stored on the middle-ware. Due to use of middle-ware, to improve its flexibility and deliver excellent performance.
 ![](https://www.guru99.com/images/1/091318_0745_DBMSArchite3.png)
 * 3-tier architecture is divided into 3 layers such as presentation layer (client tier), Application layer (Business tier) and database layer (Data tier). Client machine handles the presentation later, and finally server machine takes care pf database layer.
 
@@ -92,7 +92,7 @@ Benefits are:
 * Hide database structure.
 
 Limitations is:
-* To increase complexity of communication in between client and server because in which middleware is also used.
+* To increase complexity of communication in between client and server because in which middle-ware is also used.
 
 ###N-tier Architecture.
 * This architecture is also known as the "Multi-tier architecture", so it is scaled form of 3-tier architecture. In this architecture, entire presentations, application processing, and data management functions are isolated from each other.
