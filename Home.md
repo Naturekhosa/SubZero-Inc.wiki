@@ -4,10 +4,10 @@
 ## So far our app contains the following screens under SubZero-Inc/lib/screens/
 
 ### Account_details.dart
-- This activity allows a user to click an view their account details, listings, reset password or logout. It contains the Account Details Button which redirects the user to a page where they will be able to view and edit their account details, the user can also upload a profile picture. The will be "Your Listings" Button which redirects the user to a page where they will be able to view and edit the listings which they have created.
+- This activity allows a user to click an view their account details, listings, reset password or logout. It contains the Account Details Button which redirects the user to a page where they will be able to view and edit their account details, the user can also upload a profile picture. The will be "Your Listings" Button which redirects the user to a page where they will be able to view and edit the listings which they have created. There will also be a reset password button to allow the user to reset their password for security purposes. 
 
 ### details_screen.dart
--
+- 
 
 ### forget_password_screen.dart
 -
