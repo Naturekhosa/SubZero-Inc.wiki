@@ -4,16 +4,13 @@
 ## So far our app contains the following screens under SubZero-Inc/lib/screens/
 
 ### Account_details.dart
-- 
-### browse_listings.dart
--
-### create_listing.dart
--
+-  
+
 ### details_screen.dart
 -
+
 ### forget_password_screen.dart
 -
-
 
 ### Splash_screen.dart
 - This activity displays our logo and app name to the user.
