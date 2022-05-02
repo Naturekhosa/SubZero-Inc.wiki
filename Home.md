@@ -2,11 +2,24 @@
 
 # packages are listed and explained below
 ## So far our app contains the following screens under SubZero-Inc/lib/screens/
+
+### Account_details.dart
+- 
+### browse_listings.dart
+-
+### create_listing.dart
+-
+### details_screen.dart
+-
+### forget_password_screen.dart
+-
+
+
 ### Splash_screen.dart
 - This activity displays our logo and app name to the user.
 
 ### registration_screen.dart
-- This provides an interface and functionality to allow the user sign up with various details such as their name, surname, email adrres, city and surbub which they reside, etc.
+- This provides an interface and functionality to allow the user sign up with various details such as their name, surname, email addres, city and surbub which they reside, etc.
 
 ### login_screen.dart
 - This provides an interface and functionality to allow the user to log into the app using a valid email and password.
