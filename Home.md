@@ -94,7 +94,7 @@ Benefits are:
 Limitations is:
 * To increase complexity of communication in between client and server because in which middle-ware is also used.
 
-###N-tier Architecture.
+### N-tier Architecture.
 * This architecture is also known as the "Multi-tier architecture", so it is scaled form of 3-tier architecture. In this architecture, entire presentations, application processing, and data management functions are isolated from each other.
 
 ### Benefit is:
