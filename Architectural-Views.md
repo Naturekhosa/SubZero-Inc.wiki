@@ -7,9 +7,10 @@ The logical view consists of the login and registration screens, create a listin
 (Logical View is represented in UML using class diagrams and state diagrams)
 
 ### State Diagram
-
-A state diagram is used to represent the condition of the system or part of the system at finite instances of time. It’s a behavioural diagram and it represents the behaviour using finite state transitions.              
-We use it to state the events responsible for the change in state (we do not show what processes cause those events) and we use it to model the dynamic behaviour of the system. Moreover, state diagrams help us to understand the reaction of objects/classes to internal or external stimuli.
+* Represent the condition of the system or part of the system at finite instances of time
+* Behavioural diagram and it represents the behaviour using finite state transitions
+* Use it to state the events responsible for the change in state (we do not show what processes cause those events) and to model the dynamic behaviour of the system. 
+*Help us to understand the reaction of objects/classes to internal or external stimuli.
 
 ![login](https://user-images.githubusercontent.com/85756239/169689597-c8ae8295-f628-48fd-82ab-8fd35fcc6029.png)
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/85756239/169696125-7cdbccfc-9ed5-4ec1-9077-000e9b31c040.png)
