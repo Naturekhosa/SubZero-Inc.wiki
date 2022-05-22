@@ -40,6 +40,12 @@ Swap Shop's components allow for the user to do functionalities included in appl
 
 
 # Process View
+The process view is concerned with the dynamic aspects of the system,explaining the system processes and how they communicate. The View focuses on the runtime behaviour of the system. In the Swap Shop application, 
+
+(Represented in UML using activity diagrams and sequence diagram)
+
+
+
 ### Activity Diagram
 
 * Illustrate the flow of control in a system and refer to the steps involved in the execution of a use case. 
@@ -59,10 +65,9 @@ Swap Shop's components allow for the user to do functionalities included in appl
 # Physical View
 
 The physical view is concerned with the physical distribution of the system,as well as the physical connections between distributed parts. It depicts the system from a system engineer’s point of view. 
-Swap Shop's physical connections allow for the user to do functionalities included in application such as create a profile (registration), login, create a listing as well as browse through available listings posted by other users. Components such as Items, the Users (Accounts), the database, etc. all combined make up for how the system works together in Swap Shop. 
-
-
+Swap Shop's physical connections allow for the user to do functionalities included in application such as create a profile (registration), login, create a listing as well as browse through available listings posted by other users. The physical connections include the Swap Shop application itself and the database used to store all relevant information and perform various calculations.
 (Represented in UML using deployment diagrams)
+
 
 ### Deployment Diagram
 
