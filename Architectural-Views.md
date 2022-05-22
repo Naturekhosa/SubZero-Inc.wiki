@@ -36,6 +36,9 @@ A sequence diagram is a type of interaction diagram because it describes how—
 
 Deployment diagrams are used to visualize the topology of the physical components of a system, where the software components are deployed. These diagrams are used to describe the static deployment view of a system. They consist of nodes and their relationships. Deployment diagrams are important for visualizing, specifying, and documenting embedded, client/server, and distributed systems and also for managing executable systems through forward and reverse engineering. A deployment diagram is just a special kind of class diagram, which focuses on a system's nodes. Graphically, a deployment diagram is a collection of vertices and arcs. Deployment diagrams commonly contain Nodes and other Notations such as dependency, association relationships as well as notes and constraints.
 
+![Untitled Diagram drawio(1)](https://user-images.githubusercontent.com/85756239/169698234-b4cdd5c4-f90a-4738-a9a3-a9ba9eebff3d.png)
+
+
 ### Use Case Diagram
 
 A use case diagram is a graphical depiction of a user's possible interactions with a system. A use case diagram shows various use cases and different types of users the system has and will often be accompanied by other types of diagrams as well. The purpose of a use case diagram in UML is to demonstrate the different ways that a user might interact with a system; to capture the dynamic aspect of a system. Use case diagrams are used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
