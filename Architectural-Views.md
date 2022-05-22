@@ -28,7 +28,7 @@ The logical view consists of the login and registration screens, create a listin
 
 The development view is concerned with software administration from the 
 point of view of the programmer. The View focuses on components: modules of classes that represent independent systems or subsystems with the ability to interface with the rest of the system. 
-Swap Shop's components allow for the user to do functionalities included in application such as create a profile (registration), login, create a listing as well as browse through available listings posted by other users. Components such as Items, the Users (Accounts), the database, etc. all combined make up for how the system works together in Swap Shop. 
+Swap Shop's components allow for the user to do functionalities included in application such as create a profile (registration), login, create a listing as well as browse through available listings posted by other users. Components such as Items, the Users (Accounts), the database (in which account details includes user's information and all their items/listings) etc. all combined make up for how the system works together in Swap Shop. 
 (Represented in UML using component diagrams)
 
 ### Component Diagram
