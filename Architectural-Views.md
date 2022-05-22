@@ -39,11 +39,16 @@ Swap Shop's components allow for the user to do functionalities included in appl
 ![Component Diagram](https://user-images.githubusercontent.com/101630176/169707568-cab9374e-4c7e-4248-bf5b-ad6b082ee973.jpg)
 
 
+
 # Process View
-The process view is concerned with the dynamic aspects of the system,explaining the system processes and how they communicate. The View focuses on the runtime behaviour of the system. In the Swap Shop application, 
-
+The process view is concerned with the dynamic aspects of the system,explaining the system processes and how they communicate. The View focuses on the runtime behaviour of the system. In the Swap Shop application, the system should:
+* allow users to be able to login and create a profile through registration
+* authenticate the user's email
+* allow users to create and upload a listing
+* allow users to browse through and view listings 
+* allow users to trade
+This is all done in communication with the Firebase database, in which the system updates,retrieves and authenticates information from the database.
 (Represented in UML using activity diagrams and sequence diagram)
-
 
 
 ### Activity Diagram
@@ -61,6 +66,8 @@ The process view is concerned with the dynamic aspects of the system,explaining 
 *Allows the specification of simple runtime scenarios in a graphical manner. 
 * One of the primary uses of sequence diagrams is in the transition from requirements expressed as use cases to the next and more formal level of refinement. 
 * Use cases are often refined into one or more sequence diagrams.
+
+
 
 # Physical View
 
@@ -82,11 +89,20 @@ Graphically, a deployment diagram is a collection of vertices and arcs. Deployme
 ![Untitled Diagram drawio(1)](https://user-images.githubusercontent.com/85756239/169698234-b4cdd5c4-f90a-4738-a9a3-a9ba9eebff3d.png)
 ![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/85756239/169698701-5cb8399d-7ce9-46a0-8c31-bf324e4d7398.png)
 
-# Scenarios (View)
+# Scenarios (Use Case View)
+Scenarios, sometimes known as the use case view, describe the system’s 
+architecture through use cases – the list of steps defining interactions 
+between a role and a system to achieve some goal. 
+In Swap Shop, users are able to create a profile (registration), in which they can use to login, create a listing as well as browse through available listings posted by other users and contact users who have listed an item they wish to swap, via a chat system. 
+(Represented in UML using use case diagrams)
+
 
 ### Use Case Diagram
 
-A use case diagram is a graphical depiction of a user's possible interactions with a system. A use case diagram shows various use cases and different types of users the system has and will often be accompanied by other types of diagrams as well. The purpose of a use case diagram in UML is to demonstrate the different ways that a user might interact with a system; to capture the dynamic aspect of a system. Use case diagrams are used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
+* A graphical depiction of a user's possible interactions with a system. 
+* Shows various use cases and different types of users the system has and will often be accompanied by other types of diagrams as well. 
+* Purpose: to demonstrate the different ways that a user might interact with a system; to capture the dynamic aspect of a system. 
+* Used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
 
 ![Use Case Diagram](https://user-images.githubusercontent.com/101630176/169707624-e4df71b9-e5bf-4027-800a-1a728cd6dd20.jpg)
 
@@ -94,42 +110,4 @@ A use case diagram is a graphical depiction of a user's possible interactions wi
 
 
 
-
-
-
-
-
-
-
-
-
-![WhatsApp Image 2022-05-09 at 2 38 40 PM](https://user-images.githubusercontent.com/101325069/167412718-ce9c18e6-96ca-48a3-ad48-cb48292a78a8.jpeg)
- 
-
-## Logical View
-- The logical view is concerned with the functionality provided to users
-- Focuses on the decomposition of the system into a set of key abstractions, namely objects and classes
-- The logical view consists of the login/reg screens
-- Allows users to create and browse listings
-- Represented in UML using class diagrams and state diagrams
-
-## Development View
-- The development view is concerned with software administration from the point of view of the programmer
-- Focuses on components: modules of classes that represent independent systems or subsystems with the ability to interface with the rest of the system.
-- Represented in UML using component diagrams
-- Usermodel and UserListingdModels
-
-## Process View
-- The process view is concerned with the dynamic aspects of the system, explaining the system processes and how they communicate
-- Focuses on the runtime behaviour of the system
-- Represented in UML using activity diagrams and sequence diagrams
-
-## Physical View
-- Activity diagrams show the workflow of a system
-- Blocks represent actions
-- Diamonds represent decisions
-- Bars represent forks/joins of concurrent activities
-- Circle represents start
-- Outlined circle represents end of process
-- Similar to state diagrams, but show system activities rather than object states
 
