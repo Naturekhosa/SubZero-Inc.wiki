@@ -10,7 +10,13 @@ We use it to state the events responsible for the change in state (we do not sho
 
 1.2 Logical View – Class Diagram
 
-A class diagram is a type of UML design that falls under Structural Diagrams under the umbrella of UML Design Diagrams. It is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects. The purpose of a class diagram is to show the static structure of classifiers in a system. The diagram provides a basic notation for other structure diagrams prescribed by UML.           
+A class diagram is a type of UML design that falls under Structural Diagrams under the umbrella of UML Design Diagrams. It is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects. The purpose of a class diagram is to show the static structure of classifiers in a system. The diagram provides a basic notation for other structure diagrams prescribed by UML.      
+
+
+
+2. Development View – Component Diagram
+
+A component diagram, also known as a UML component diagram, describes the organization and wiring of the physical components in a system. Component diagrams are often drawn to help model implementation details and double-check that every aspect of the system's required functions is covered by planned development.     
 
 
 
@@ -29,7 +35,7 @@ A class diagram is a type of UML design that falls under Structural Diagrams und
 
 
 ![WhatsApp Image 2022-05-09 at 2 38 40 PM](https://user-images.githubusercontent.com/101325069/167412718-ce9c18e6-96ca-48a3-ad48-cb48292a78a8.jpeg)
-
+ 
 
 ## Logical View
 - The logical view is concerned with the functionality provided to users
