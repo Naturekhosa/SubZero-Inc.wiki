@@ -17,18 +17,29 @@ The logical view consists of the login and registration screens, create a listin
 
 ### Class Diagram
 
-A class diagram is a type of UML design that falls under Structural Diagrams under the umbrella of UML Design Diagrams. It is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects. The purpose of a class diagram is to show the static structure of classifiers in a system. The diagram provides a basic notation for other structure diagrams prescribed by UML.      
+* Structural Diagrams under the umbrella of UML Design Diagrams.
+* A type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
+* Purpose: to show the static structure of classifiers in a system. 
+* Provides a basic notation for other structure diagrams prescribed by UML.      
 
 
 
-## Development View
+# Development View
+
+The development view is concerned with software administration from the 
+point of view of the programmer. The View focuses on components: modules of classes that represent independent systems or subsystems with the ability to interface with the rest of the system. 
+Swap Shop's components allow for the user to do functionalities included in application such as create a profile (registration), login, create a listing as well as browse through available listings posted by other users. Components such as Items, the Users (Accounts), the database, etc. all combined make up for how the system works together in Swap Shop. 
+(Represented in UML using component diagrams)
+
 ### Component Diagram
 
-A component diagram, also known as a UML component diagram, describes the organization and wiring of the physical components in a system. Component diagrams are often drawn to help model implementation details and double-check that every aspect of the system's required functions is covered by planned development.     
+* Describes the organization and wiring of the physical components in a system.
+* Drawn to help model implementation details and double-check that every aspect of the system's required functions is covered by planned development. 
+    
 ![Component Diagram](https://user-images.githubusercontent.com/101630176/169707568-cab9374e-4c7e-4248-bf5b-ad6b082ee973.jpg)
 
 
-## Process View
+# Process View
 ### Activity Diagram
 
 Activity Diagrams are used to illustrate the flow of control in a system and refer to the steps involved in the execution of a use case. They model sequential and concurrent activities using activity diagrams. Essentially, the diagrams depict workflows visually using an activity diagram. An activity diagram focuses on the condition of flow and the sequence in which it happens. As designers, we describe or depict what causes a particular event using an activity diagram. An activity diagram portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. 
