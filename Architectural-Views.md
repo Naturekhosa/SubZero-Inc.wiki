@@ -44,12 +44,11 @@ Swap Shop's components allow for the user to do functionalities included in appl
 
 Activity Diagrams are used to illustrate the flow of control in a system and refer to the steps involved in the execution of a use case. They model sequential and concurrent activities using activity diagrams. Essentially, the diagrams depict workflows visually using an activity diagram. An activity diagram focuses on the condition of flow and the sequence in which it happens. As designers, we describe or depict what causes a particular event using an activity diagram. An activity diagram portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. 
 
-## Process View
 ### Sequence Diagram
 
 A sequence diagram is a type of interaction diagram because it describes how—and in what order—a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for a new system or to document an existing process. A sequence diagram shows, as parallel vertical lines (lifelines), different processes or objects that live simultaneously, and, as horizontal arrows, the messages exchanged between them, in the order in which they occur. This allows the specification of simple runtime scenarios in a graphical manner. One of the primary uses of sequence diagrams is in the transition from requirements expressed as use cases to the next and more formal level of refinement. Use cases are often refined into one or more sequence diagrams.
 
-## Physical View
+#Physical View
 ### Deployment Diagram
 
 Deployment diagrams are used to visualize the topology of the physical components of a system, where the software components are deployed. These diagrams are used to describe the static deployment view of a system. They consist of nodes and their relationships. Deployment diagrams are important for visualizing, specifying, and documenting embedded, client/server, and distributed systems and also for managing executable systems through forward and reverse engineering. A deployment diagram is just a special kind of class diagram, which focuses on a system's nodes. Graphically, a deployment diagram is a collection of vertices and arcs. Deployment diagrams commonly contain Nodes and other Notations such as dependency, association relationships as well as notes and constraints.
@@ -58,7 +57,8 @@ Deployment diagrams are used to visualize the topology of the physical component
 ![Untitled Diagram drawio(1)](https://user-images.githubusercontent.com/85756239/169698234-b4cdd5c4-f90a-4738-a9a3-a9ba9eebff3d.png)
 ![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/85756239/169698701-5cb8399d-7ce9-46a0-8c31-bf324e4d7398.png)
 
-##Scenarios (View)
+# Scenarios (View)
+
 ### Use Case Diagram
 
 A use case diagram is a graphical depiction of a user's possible interactions with a system. A use case diagram shows various use cases and different types of users the system has and will often be accompanied by other types of diagrams as well. The purpose of a use case diagram in UML is to demonstrate the different ways that a user might interact with a system; to capture the dynamic aspect of a system. Use case diagrams are used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
