@@ -8,6 +8,18 @@ We use it to state the events responsible for the change in state (we do not sho
 ![login](https://user-images.githubusercontent.com/85756239/169689597-c8ae8295-f628-48fd-82ab-8fd35fcc6029.png)
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/85756239/169696125-7cdbccfc-9ed5-4ec1-9077-000e9b31c040.png)
 
+1.2 Logical View – Class Diagram
+
+A class diagram is a type of UML design that falls under Structural Diagrams under the umbrella of UML Design Diagrams. It is a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects. The purpose of a class diagram is to show the static structure of classifiers in a system. The diagram provides a basic notation for other structure diagrams prescribed by UML.           
+
+
+
+
+
+
+
+
+
 
 
 
