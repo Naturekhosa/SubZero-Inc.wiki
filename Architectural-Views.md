@@ -1,3 +1,18 @@
+The attachments below contain the diagrams for the following views:
+
+1.1 Logical View – State Diagram
+
+A state diagram is used to represent the condition of the system or part of the system at finite instances of time. It’s a behavioural diagram and it represents the behaviour using finite state transitions.              
+We use it to state the events responsible for the change in state (we do not show what processes cause those events) and we use it to model the dynamic behaviour of the system. Moreover, state diagrams help us to understand the reaction of objects/classes to internal or external stimuli.
+
+![login](https://user-images.githubusercontent.com/85756239/169689597-c8ae8295-f628-48fd-82ab-8fd35fcc6029.png)
+
+
+
+
+
+
+
 
 ![WhatsApp Image 2022-05-09 at 2 38 40 PM](https://user-images.githubusercontent.com/101325069/167412718-ce9c18e6-96ca-48a3-ad48-cb48292a78a8.jpeg)
 
