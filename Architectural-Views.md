@@ -1,6 +1,11 @@
 The attachments below contain the diagrams for the following views:
 
-## Logical View
+# Logical View
+The logical view is concerned with the functionality provided to users and focuses on the decomposition of the system into a set of key abstractions, namely objects and classes. Swap Shop allows users to be able to create a profile (registration), in which they can use to login, create a listing as well as browse through available listings posted by other users and contact users who have listed an item they wish to swap, via a chat system. 
+The logical view consists of the login and registration screens, create a listing screen, screen to browse through available listings as well as the chat system screen.
+
+(Logical View is represented in UML using class diagrams and state diagrams)
+
 ### State Diagram
 
 A state diagram is used to represent the condition of the system or part of the system at finite instances of time. It’s a behavioural diagram and it represents the behaviour using finite state transitions.              
@@ -19,6 +24,7 @@ A class diagram is a type of UML design that falls under Structural Diagrams und
 ### Component Diagram
 
 A component diagram, also known as a UML component diagram, describes the organization and wiring of the physical components in a system. Component diagrams are often drawn to help model implementation details and double-check that every aspect of the system's required functions is covered by planned development.     
+![Component Diagram](https://user-images.githubusercontent.com/101630176/169707568-cab9374e-4c7e-4248-bf5b-ad6b082ee973.jpg)
 
 
 ## Process View
@@ -40,10 +46,12 @@ Deployment diagrams are used to visualize the topology of the physical component
 ![Untitled Diagram drawio(1)](https://user-images.githubusercontent.com/85756239/169698234-b4cdd5c4-f90a-4738-a9a3-a9ba9eebff3d.png)
 ![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/85756239/169698701-5cb8399d-7ce9-46a0-8c31-bf324e4d7398.png)
 
-
+##Scenarios (View)
 ### Use Case Diagram
 
 A use case diagram is a graphical depiction of a user's possible interactions with a system. A use case diagram shows various use cases and different types of users the system has and will often be accompanied by other types of diagrams as well. The purpose of a use case diagram in UML is to demonstrate the different ways that a user might interact with a system; to capture the dynamic aspect of a system. Use case diagrams are used to gather the requirements of a system including internal and external influences. These requirements are mostly design requirements. Hence, when a system is analyzed to gather its functionalities, use cases are prepared and actors are identified.
+
+![Use Case Diagram](https://user-images.githubusercontent.com/101630176/169707624-e4df71b9-e5bf-4027-800a-1a728cd6dd20.jpg)
 
 
 
@@ -88,33 +96,3 @@ A use case diagram is a graphical depiction of a user's possible interactions wi
 - Outlined circle represents end of process
 - Similar to state diagrams, but show system activities rather than object states
 
-
-The App makes use of the 'userModel.dart' class in order to send and retrieve data to and from the database. It has the following attributes   
-  String? uid;
-  String? name;
-  String? surname;
-  String? username;
-  String? email;
-  String? province;
-  String? city;
-these attributes are declared in the constructor.
-The class makes use of two functions, the 'toMap' and 'fromMap' 
-The toMap function links all the attributes into a map to be sent to the database
-The fromMap function retrieves the data from the database as a map and sets the data values to the above attributes 
-
-The App also makes use of the 'userListingModel.dart' class in order to send and retrieve listings to and from the database. It has the following attributes   
-  String? uid;
-  String? listingProvince;
-  String? listingCity;
-  String? listingID;
-  String? itemName;
-  String? category;
-  String? description;
-  String? imageURL;
-  String? listingTime;
-  List<String>? subCategories;
-
-these attributes are declared in the constructor.
-The class makes use of two functions, the 'toMap' and 'fromMap' 
-The toMap function links all the attributes into a map to be sent to the database
-The fromMap function retrieves the data from the database as a map and sets the data values to the above attributes 
