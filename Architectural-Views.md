@@ -66,9 +66,16 @@ This is all done in communication with the Firebase database, in which the syste
 *Allows the specification of simple runtime scenarios in a graphical manner. 
 * One of the primary uses of sequence diagrams is in the transition from requirements expressed as use cases to the next and more formal level of refinement. 
 * Use cases are often refined into one or more sequence diagrams.
+
+**Login**
 ![WhatsApp Image 2022-05-22 at 2 01 22 PM](https://user-images.githubusercontent.com/85756239/169717187-9958d365-18a5-436a-9988-a1bbf3abc1af.jpeg)
 
+**Registration**
 ![registration drawio](https://user-images.githubusercontent.com/85756239/169722202-50a85584-41ae-4cae-891e-51eb63f943dc.png)
+
+**Create listing**
+![create listing drawio](https://user-images.githubusercontent.com/85756239/169723859-4f9e77d4-5b6d-497d-a007-120367875fa0.png)
+
 
 
 
