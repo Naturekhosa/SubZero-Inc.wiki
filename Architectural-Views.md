@@ -71,6 +71,13 @@ This is all done in communication with the Firebase database, in which the syste
 * Focuses on the condition of flow and the sequence in which it happens. As designers, we describe or depict what causes a particular event using an activity diagram. 
 * Portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. 
 
+
+![Activity Diagram drawio](https://user-images.githubusercontent.com/85756239/169786566-512f0bbd-eb0c-4b83-8c8d-17c1eaba047e.png)
+
+
+
+
+
 ### Sequence Diagram
 
 * Type of interaction diagram because it describes how—and in what order—a group of objects works together. 
