@@ -11,6 +11,8 @@ The logical view consists of the login and registration screens, create a listin
 * Behavioural diagram and it represents the behaviour using finite state transitions
 * Use it to state the events responsible for the change in state (we do not show what processes cause those events) and to model the dynamic behaviour of the system. 
 *Help us to understand the reaction of objects/classes to internal or external stimuli.
+
+
 **Login**
 
 ![login](https://user-images.githubusercontent.com/85756239/169689597-c8ae8295-f628-48fd-82ab-8fd35fcc6029.png)
