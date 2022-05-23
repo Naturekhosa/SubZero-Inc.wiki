@@ -92,7 +92,7 @@ This is all done in communication with the Firebase database, in which the syste
 ![WhatsApp Image 2022-05-22 at 2 01 22 PM](https://user-images.githubusercontent.com/85756239/169717187-9958d365-18a5-436a-9988-a1bbf3abc1af.jpeg)
 
 **Registration**
-![registration drawio](https://user-images.githubusercontent.com/85756239/169722202-50a85584-41ae-4cae-891e-51eb63f943dc.png)
+![Registration Sprint](https://user-images.githubusercontent.com/101630176/169791931-3f1b8644-c6c5-46ff-b83a-d1ebc14b0ffc.jpg)
 
 **Create listing**
 ![create listing drawio](https://user-images.githubusercontent.com/85756239/169723859-4f9e77d4-5b6d-497d-a007-120367875fa0.png)
