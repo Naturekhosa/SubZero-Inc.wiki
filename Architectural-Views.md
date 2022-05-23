@@ -68,6 +68,7 @@ This is all done in communication with the Firebase database, in which the syste
 * Use cases are often refined into one or more sequence diagrams.
 
 **Login**
+
 ![WhatsApp Image 2022-05-22 at 2 01 22 PM](https://user-images.githubusercontent.com/85756239/169717187-9958d365-18a5-436a-9988-a1bbf3abc1af.jpeg)
 
 **Registration**
