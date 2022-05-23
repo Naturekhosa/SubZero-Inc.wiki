@@ -30,7 +30,11 @@ The logical view consists of the login and registration screens, create a listin
 * Structural Diagrams under the umbrella of UML Design Diagrams.
 * A type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
 * Purpose: to show the static structure of classifiers in a system. 
-* Provides a basic notation for other structure diagrams prescribed by UML.      
+* Provides a basic notation for other structure diagrams prescribed by UML. 
+     
+![Class Diagram drawio](https://user-images.githubusercontent.com/85756239/169808402-3c3323e2-9082-4e0f-8270-7651079c7178.png)
+
+
 
 
 
