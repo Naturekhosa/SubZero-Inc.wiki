@@ -18,7 +18,10 @@ Delete Listing
 Create a link for listing item
 
 [Swap Shop Documentation.docx](https://github.com/Naturekhosa/SubZero-Inc/files/8840441/Swap.Shop.Documentation.docx)
+
 [Swap Shop Sprint 2 Documentation.docx](https://github.com/Naturekhosa/SubZero-Inc/files/8840443/Swap.Shop.Sprint.2.Documentation.docx)
+
 [Swap Shop Sprint 3 Documentation.docx](https://github.com/Naturekhosa/SubZero-Inc/files/8840446/Swap.Shop.Sprint.3.Documentation.docx)
+
 [Swap Shop Sprint 4 Documentation.docx](https://github.com/Naturekhosa/SubZero-Inc/files/8840447/Swap.Shop.Sprint.4.Documentation.docx)
 
